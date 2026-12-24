@@ -1,7 +1,7 @@
 # flashcard-tools
 Random tools to use with flashcardViewer.koplugin
 
-## flashcardCreator
+## flashcardCreator.html
 
 HTML file that helps you build an import file.
 
