@@ -6,7 +6,7 @@ Random tools to use with flashcardViewer.koplugin
 
 > This was vibecoded!!! If that's something you want to avoid DO NOT USE this file!!!
 >
-> This was based on an flashcardGenerator.py 
+> There's an alternative down under this file. 
 
 HTML file that helps you build an import file.
 
